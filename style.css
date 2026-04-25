@@ -1,0 +1,159 @@
+.body{
+  margin: 0;
+  font-family: Arial;
+  background-color: #f5f5dc;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8b4513;
+  color: white;
+  padding: 10px 20px;
+}
+
+.menu-btn {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+header input {
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  left: -220px;
+  top: 0;
+  width: 220px;
+  height: 100%;
+  background: #8b4513;
+  transition: 0.3s;
+  padding-top: 20px;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #a0522d;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  z-index: 999;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+  background: #fff8e7;
+  flex-wrap: wrap;
+}
+
+.hero img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Buttons */
+button {
+  background: #8b4513;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a0522d;
+}
+
+/* Dishes */
+.featured {
+  text-align: center;
+  padding: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border: 2px solid #8b4513;
+  border-radius: 10px;
+  width: 180px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* السعر */
+.price {
+  display: inline-block;
+  background: linear-gradient(45deg, #8b4513, #a0522d);
+  color: white;
+  padding: 6px 15px;
+  margin-bottom: 15px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Actions */
+.actions {
+  text-align: center;
+  margin: 30px;
+}
+
+.actions button {
+  margin: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero img {
+    width: 90%;
+  }
+}
